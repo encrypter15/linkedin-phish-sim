@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.env
+*.env.local
+*.env.*
+
+# Logs & temp
+logs/
+*.log
+*.logs
+tmp/
+temp/
+
+# Data (victim / scraped info)
+data/
+*.jsonl
+*.csv.secret
+*.tokens
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# PyInstaller / build
+build/
+dist/
+*.spec
+
+# Testing / junk
+*.bak
+*.tmp

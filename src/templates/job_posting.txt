@@ -1,0 +1,22 @@
+Senior Python Backend Developer – Remote (USD 140k–180k + equity)
+
+{{target_company}} is a Series C fintech scale-up building next-gen payment infrastructure. We're hiring senior backend engineers who love clean architecture, high-throughput systems, and actually shipping code that moves billions.
+
+You:
+- 6+ years Python (FastAPI/Flask/Django)
+- Strong experience with microservices, Kafka, PostgreSQL, Redis
+- AWS or GCP production experience
+- Bonus: crypto, payments, or fraud detection background
+
+Perks:
+- Fully remote (US only this role)
+- 401k match, health/dental/vision
+- 4 weeks PTO + your birthday off
+- Equity package (0.08–0.25%)
+
+Interested? Reply here or DM me directly – happy to hop on a quick call this week.
+
+Best regards,  
+{{recruiter_name}}  
+{{recruiter_title}}  
+{{target_company}}

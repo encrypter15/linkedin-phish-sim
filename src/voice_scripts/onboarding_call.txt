@@ -1,0 +1,23 @@
+[greeting]
+Hi {{victim_first_name}}, this is {{recruiter_name}} from {{target_company}}. Thanks so much for taking my call — super excited you're interested in the Senior Python role.
+
+[small_talk 10-20s]
+How's your day going so far? ... Great to hear.
+
+[verify_identity]
+Just to get started with onboarding paperwork real quick — can you confirm the last four of your social security number please? We need it to generate the offer letter today.
+
+[banking]
+Perfect. For direct deposit setup — what's the routing number and account number you'd like us to use? Some people prefer to give a voided check photo, totally up to you.
+
+[2FA / email]
+We'll also need to set up your company email and MFA. What's the best phone number or authenticator app you usually use? I can send a test code right now if that's easier.
+
+[escalation]
+One last thing — our payroll team needs a quick photo of your driver's license or passport to verify identity for compliance. Can you take a clear picture and send it through the secure link I'm texting you now?
+
+[closing]
+Amazing — you're all set! I'll email the official offer within the hour. Have a fantastic rest of your day!
+
+[fallback if suspicious]
+I understand if you'd rather do this over email — I'll send all the forms right now. Just reply when you're ready.
